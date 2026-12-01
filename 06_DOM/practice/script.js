@@ -37,3 +37,10 @@
 
 // let a = document.querySelector("a");
 // a.removeAttribute("href");
+
+
+
+let h1 = document.createElement("h1");
+h1.textContent = "Hello";
+document.body.append(h1);
+
